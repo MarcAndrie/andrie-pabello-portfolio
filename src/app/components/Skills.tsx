@@ -1,20 +1,20 @@
 
 const skillGroups = [
   {
-    title: "Data Analysis",
-    skills: ["SQL", "Python", "Excel", "Pandas", "NumPy"],
+    title: "Languages",
+    skills: ["JavaScript", "TypeScript", "Python", "PHP", "C#", "Java", "SQL"],
   },
   {
-    title: "Business Intelligence",
-    skills: ["Power BI", "DAX", "Data Visualization", "KPI Reporting"],
+    title: "Frameworks & Libraries",
+    skills: ["React.js", "Next.js", "Node.js", "Express.js", "ASP.NET Core MVC", "Tailwind CSS"],
   },
   {
-    title: "Databases",
-    skills: ["PostgreSQL", "MySQL"],
+    title: "Backend & Databases",
+    skills: ["PostgreSQL", "MySQL", "REST APIs", "JWT Authentication", "Entity Framework Core"],
   },
   {
     title: "Tools & Technologies",
-    skills: ["Git", "GitHub", "VBA", "Streamlit", "Jupyter Notebook"],
+    skills: ["Git", "GitHub", "VS Code", "Postman", "npm", "Composer", "ChatGPT", "Claude", "Copilot"],
   },
 ];
 

@@ -15,21 +15,21 @@ export default function About() {
         <div className="space-y-5 text-base leading-8 text-foreground/75">
           <p>
             I'm a Computer Science graduate from Emilio Aguinaldo College –
-            Cavite with a strong interest in data analytics and business
-            intelligence.
+            Cavite with hands-on experience in full-stack application development,
+            backend engineering, and relational database management.
           </p>
 
           <p>
-            My experience comes from hands-on analytics projects and
-            technical internship work. I've worked with SQL, Python,
-            Excel, and Power BI to explore datasets, perform data
-            preparation, develop dashboards, and communicate findings.
+            I have built web applications involving REST APIs, authentication,
+            role-based access, real-time communication, and secure data
+            management. My internship and academic projects have strengthened
+            my ability to translate requirements into functional software.
           </p>
 
           <p>
-            I'm continuously improving my analytical skills and looking
-            for opportunities to contribute to data-driven teams while
-            growing as a Data Analyst.
+            I demonstrate analytical problem-solving and independent technical
+            learning, and I'm looking for a junior software engineering role
+            where I can contribute, learn, and grow with a development team.
           </p>
         </div>
       </div>

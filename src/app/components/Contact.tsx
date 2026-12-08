@@ -8,12 +8,12 @@ export default function Contact() {
         </p>
 
         <h2 className="mt-5 max-w-3xl font-heading text-4xl font-bold leading-tight sm:text-5xl">
-          Let's connect and create something meaningful with data.
+          Let's build reliable software together.
         </h2>
 
         <p className="mt-6 max-w-xl leading-7 text-foreground/70">
-          I'm open to entry-level opportunities in Data Analytics,
-          Business Intelligence, and Reporting. Feel free to reach out.
+          I'm open to Junior Software Engineer and entry-level software
+          development opportunities. Feel free to reach out.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">

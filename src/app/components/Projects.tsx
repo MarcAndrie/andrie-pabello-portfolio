@@ -2,47 +2,32 @@
 const projects = [
   {
     number: "01",
-    name: "6M Mart",
-    category: "Retail Business Intelligence",
-    github: "https://github.com/MarcAndrie/6M-Mart-BI-Project",
+    name: "EAC-C Room Scheduling System & Room Finder",
+    category: "Full-Stack Thesis Project",
+    github: "https://github.com/MarcAndrie",
     description:
-      "An end-to-end retail analytics project analyzing two years of simulated sales, profitability, returns, promotions, and inventory data across eight branches.",
-    tools: ["Python", "PostgreSQL", "SQL", "Power BI", "Excel"],
+      "A full-stack room scheduling platform with role-based functionality for administrators, faculty, and students.",
+    tools: ["PostgreSQL", "React", "Next.js", "Socket.IO", "JWT", "CSP"],
     highlights: [
-      "₱37.52M net sales",
-      "28.21% gross profit margin",
-      "40,050 transactions analyzed",
-      "Inventory and stockout monitoring",
+      "Constraint-based scheduling conflict detection",
+      "Real-time room availability with WebSockets",
+      "50+ secure REST API endpoints",
+      "JWT auth and bulk CSV/XLSX uploads",
     ],
   },
   {
     number: "02",
-    name: "Customer Churn Analytics",
-    category: "Predictive Analytics",
+    name: "Google Docs Clone",
+    category: "Document Management & Collaboration",
     github: "https://github.com/MarcAndrie",
     description:
-      "A customer churn analysis project combining exploratory data analysis, machine learning, and interactive reporting to identify customer retention patterns.",
-    tools: ["Python", "Pandas", "XGBoost", "Power BI", "Streamlit", "SHAP"],
+      "A web-based document management application for creating, editing, organizing, and sharing documents.",
+    tools: ["PHP", "JavaScript", "MySQL", "HTML", "CSS"],
     highlights: [
-      "7,000+ customer records",
-      "83.5% model accuracy",
-      "Customer churn analysis",
-      "Predictive insights and visualization",
-    ],
-  },
-  {
-    number: "03",
-    name: "Online Retail Data Analysis",
-    category: "Excel & Data Quality",
-    github: "https://github.com/MarcAndrie",
-    description:
-      "An Excel and VBA project focused on cleaning and analyzing an online retail dataset, automating data quality checks, and preparing sales summaries.",
-    tools: ["Microsoft Excel", "VBA", "Pivot Tables"],
-    highlights: [
-      "41,910 records processed",
-      "Automated data quality checks",
-      "Revenue and transaction status tracking",
-      "Sales summary reporting",
+      "Read/write document permissions",
+      "User management and access control",
+      "Asynchronous JavaScript and PHP APIs",
+      "Automatic saving, messaging, and activity logs",
     ],
   },
 ];
@@ -60,8 +45,8 @@ export default function Projects() {
             Selected work.
           </h2>
           <p className="max-w-sm text-sm leading-6 text-foreground/65">
-            A collection of projects demonstrating my analytical,
-            technical, and problem-solving skills.
+            A collection of projects demonstrating my full-stack,
+            backend, database, and problem-solving skills.
           </p>
         </div>
 

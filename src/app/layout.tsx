@@ -15,16 +15,16 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL("https://andrie-pabello-portfolio.vercel.app/"),
   title: {
-    default: "Andrie Pabello | Data Analyst",
+    default: "Andrie Pabello | Junior Software Engineer",
     template: "%s | Andrie Pabello",
   },
   description:
-    "Explore the portfolio of Andrie Pabello, a Data Analyst and BI Enthusiast specializing in SQL, Python, Power BI, Excel, and data analytics projects.",
+    "Explore the portfolio of Andrie Pabello, a Junior Software Engineer specializing in full-stack development, REST APIs, backend engineering, and relational databases.",
 
   openGraph: {
-    title: "Andrie Pabello | Data Analyst",
+    title: "Andrie Pabello | Junior Software Engineer",
     description:
-      "Turning data into meaningful insights. Explore my analytics projects, technical skills, and experience.",
+      "Building reliable web applications and scalable software solutions.",
     siteName: "Andrie Pabello Portfolio",
     locale: "en_PH",
     type: "website",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Andrie Pabello | Data Analyst",
+    title: "Andrie Pabello | Junior Software Engineer",
     description:
-      "Explore my data analytics projects, skills, and experience.",
+      "Explore my software development projects, technical skills, and experience.",
   },
 
   robots: {
